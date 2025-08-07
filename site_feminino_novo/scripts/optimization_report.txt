@@ -1,0 +1,121 @@
+Relatório de Otimização de Imagens
+========================================
+
+Arquivo: dr-daniel.png
+  Tamanho Original: 288.16 KB (295079 bytes)
+  Dimensões Originais: (600, 750)
+  PNG Otimizado: 288.16 KB (Redução: 0.00%)
+  WebP Gerado: 114.61 KB (Redução sobre original: 60.23%)
+--------------------
+Arquivo: fracasso-1.png
+  Tamanho Original: 2.24 MB (2345745 bytes)
+  Dimensões Originais: (1536, 1024)
+  Novas Dimensões: (300, 200)
+  PNG Otimizado: 83.93 KB (Redução: 96.34%)
+  WebP Gerado: 21.64 KB (Redução sobre original: 99.06%)
+--------------------
+Arquivo: fracasso-2.png
+  Tamanho Original: 2.56 MB (2682331 bytes)
+  Dimensões Originais: (1536, 1024)
+  Novas Dimensões: (300, 200)
+  PNG Otimizado: 82.41 KB (Redução: 96.85%)
+  WebP Gerado: 22.96 KB (Redução sobre original: 99.12%)
+--------------------
+Arquivo: fracasso-3.png
+  Tamanho Original: 1.99 MB (2084542 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (200, 200)
+  PNG Otimizado: 65.79 KB (Redução: 96.77%)
+  WebP Gerado: 20.14 KB (Redução sobre original: 99.01%)
+--------------------
+Arquivo: hero.png
+  Tamanho Original: 2.35 MB (2464343 bytes)
+  Dimensões Originais: (1024, 1536)
+  Novas Dimensões: (720, 1080)
+  PNG Otimizado: 1.03 MB (Redução: 56.23%)
+  WebP Gerado: 243.39 KB (Redução sobre original: 89.89%)
+--------------------
+Arquivo: logo-header.png
+  Tamanho Original: 1.47 MB (1543454 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (100, 100)
+  PNG Otimizado: 7.79 KB (Redução: 99.48%)
+  WebP Gerado: 5.64 KB (Redução sobre original: 99.63%)
+--------------------
+Arquivo: plano-1.png
+  Tamanho Original: 1.06 MB (1114957 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (300, 300)
+  PNG Otimizado: 65.44 KB (Redução: 93.99%)
+  WebP Gerado: 10.29 KB (Redução sobre original: 99.05%)
+--------------------
+Arquivo: plano-2.png
+  Tamanho Original: 1014.51 KB (1038855 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (300, 300)
+  PNG Otimizado: 52.32 KB (Redução: 94.84%)
+  WebP Gerado: 6.24 KB (Redução sobre original: 99.38%)
+--------------------
+Arquivo: plano-3.png
+  Tamanho Original: 1.05 MB (1103897 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (300, 300)
+  PNG Otimizado: 54.77 KB (Redução: 94.92%)
+  WebP Gerado: 8.94 KB (Redução sobre original: 99.17%)
+--------------------
+Arquivo: problema-1.png
+  Tamanho Original: 111.08 KB (113747 bytes)
+  Dimensões Originais: (300, 300)
+  Novas Dimensões: (400, 400)
+  PNG Otimizado: 176.71 KB (Redução: -59.08%)
+  WebP Gerado: 37.23 KB (Redução sobre original: 66.48%)
+--------------------
+Arquivo: problema-2.png
+  Tamanho Original: 1.33 MB (1395870 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (400, 400)
+  PNG Otimizado: 170.48 KB (Redução: 87.49%)
+  WebP Gerado: 31.21 KB (Redução sobre original: 97.71%)
+--------------------
+Arquivo: problema-3.png
+  Tamanho Original: 188.28 KB (192800 bytes)
+  Dimensões Originais: (400, 400)
+  PNG Otimizado: 188.28 KB (Redução: 0.00%)
+  WebP Gerado: 35.38 KB (Redução sobre original: 81.21%)
+--------------------
+Arquivo: problema-4.png
+  Tamanho Original: 230.37 KB (235899 bytes)
+  Dimensões Originais: (400, 400)
+  PNG Otimizado: 230.37 KB (Redução: 0.00%)
+  WebP Gerado: 51.94 KB (Redução sobre original: 77.45%)
+--------------------
+Arquivo: sucesso-1.png
+  Tamanho Original: 2.29 MB (2399867 bytes)
+  Dimensões Originais: (1536, 1024)
+  Novas Dimensões: (300, 200)
+  PNG Otimizado: 90.31 KB (Redução: 96.15%)
+  WebP Gerado: 25.95 KB (Redução sobre original: 98.89%)
+--------------------
+Arquivo: sucesso-2.png
+  Tamanho Original: 1.91 MB (2005919 bytes)
+  Dimensões Originais: (1024, 1024)
+  Novas Dimensões: (200, 200)
+  PNG Otimizado: 61.45 KB (Redução: 96.86%)
+  WebP Gerado: 18.60 KB (Redução sobre original: 99.05%)
+--------------------
+Arquivo: sucesso-3.png
+  Tamanho Original: 2.49 MB (2607661 bytes)
+  Dimensões Originais: (1536, 1024)
+  Novas Dimensões: (300, 200)
+  PNG Otimizado: 102.63 KB (Redução: 95.97%)
+  WebP Gerado: 31.32 KB (Redução sobre original: 98.77%)
+--------------------
+
+Resumo Geral:
+  Arquivos de imagem processados: 16
+  Arquivos com erro/pulados: 0
+  Tamanho Original Total: 22.53 MB
+  Tamanho PNG Otimizado Total: 2.71 MB
+    Redução Total (PNG vs Original): 87.98%
+  Tamanho WebP Total: 685.48 KB
+    Redução Total (WebP vs Original): 97.03%

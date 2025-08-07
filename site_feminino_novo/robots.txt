@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://seudominio.com/sitemap.xml
+
+# Disallow specific files/directories (if any)
+Disallow: /js/
+Disallow: /css/
+Disallow: *.pdf
+Disallow: /admin/
+Disallow: /private/
+
+# Allow important directories
+Allow: /images/
+
+# Crawl-delay (optional - adjust as needed)
+Crawl-delay: 1

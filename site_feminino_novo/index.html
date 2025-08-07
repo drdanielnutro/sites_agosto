@@ -38,7 +38,7 @@
     <meta property="og:url" content="https://seudominio.com/">
     <meta property="og:title" content="Dr. Daniel Araújo | Nutrologia e Emagrecimento">
     <meta property="og:description" content="Tratamento médico especializado para mulheres que lutam contra o ganho de peso e a alimentação emocional. Abordagem médica personalizada em Divinópolis-MG.">
-    <meta property="og:image" content="https://seudominio.com/images/simplificadas/logo-header.webp">
+    <meta property="og:image" content="https://seudominio.com/images/simplificadas/novoHero.webp">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Dr. Daniel Araújo - Nutrologia">
     
@@ -47,7 +47,7 @@
     <meta property="twitter:url" content="https://seudominio.com/">
     <meta property="twitter:title" content="Dr. Daniel Araújo | Nutrologia e Emagrecimento">
     <meta property="twitter:description" content="Tratamento médico especializado para mulheres que lutam contra o ganho de peso e a alimentação emocional.">
-    <meta property="twitter:image" content="https://seudominio.com/images/simplificadas/logo-header.webp">
+    <meta property="twitter:image" content="https://seudominio.com/images/simplificadas/novoHero.webp">
     
     <!-- Canonical URL -->
     <link rel="canonical" href="https://seudominio.com/">
@@ -56,34 +56,282 @@
     
     <!-- Critical CSS Inline -->
     <style>
-        /* Critical Mobile CSS - Above the fold */
-        :root{--mobile-base-font:16px;--mobile-line-height:1.7;--mobile-spacing:1rem;--mobile-border-radius:8px;--mobile-touch-target:44px;--mobile-max-width:350px;--primary:#007bff;--text:#333}
-        *{box-sizing:border-box}
-        body{margin:0;font-family:'Inter','Poppins',sans-serif;line-height:1.6;color:var(--text);overflow-x:hidden}
-        .header{position:sticky;top:0;background:#fff;z-index:999;box-shadow:0 2px 5px rgba(0,0,0,0.1);transition:transform 0.3s ease}
-        .container{max-width:1200px;margin:0 auto;padding:0 1rem}
-        .mobile-menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:0.5rem;z-index:1001}
-        .logo-img{max-height:50px;width:auto}
-        .btn{display:inline-flex;align-items:center;justify-content:center;padding:1rem 1.5rem;font-size:1rem;text-decoration:none;border:none;cursor:pointer;border-radius:var(--mobile-border-radius);transition:all 0.2s ease;min-height:var(--mobile-touch-target)}
-        .hero{padding:2rem 0;text-align:center}
-        .headline{font-size:2rem;line-height:1.2;margin-bottom:1rem;font-weight:700}
-        .subheadline{font-size:1.125rem;line-height:1.5;margin-bottom:1.5rem;opacity:0.9}
-        @media (max-width:1024px){
-            .mobile-menu-toggle{display:block}
-            .main-nav{position:fixed;top:0;right:-100%;width:80%;max-width:300px;height:100vh;background:#fff;box-shadow:-5px 0 15px rgba(0,0,0,0.1);transition:right 0.3s ease;z-index:1000;overflow-y:auto}
-            .main-nav.active{right:0}
-            .main-nav ul{flex-direction:column;padding:2rem 1rem;margin:0}
-            .mobile-menu-toggle span{display:block;width:25px;height:3px;background:var(--text);margin:5px 0;transition:all 0.3s ease}
-            .header .container{display:flex;justify-content:space-between;align-items:center}
-            .btn{width:100%;max-width:var(--mobile-max-width);margin:0.5rem auto}
-            html{font-size:var(--mobile-base-font)}
-            body{line-height:var(--mobile-line-height)}
-            h1{font-size:2rem!important;line-height:1.2!important;margin-bottom:1rem;font-weight:700!important}
-            h2{font-size:1.75rem!important;line-height:1.3!important;margin-bottom:1rem;font-weight:600!important}
-            h3{font-size:1.375rem!important;line-height:1.4!important;margin-bottom:0.75rem;font-weight:600!important}
-            p{font-size:1rem!important;line-height:var(--mobile-line-height)!important;margin-bottom:1rem}
-            .headline{font-size:1.75rem!important;line-height:1.2!important;margin-bottom:0.75rem}
-            .subheadline{font-size:1.125rem!important;line-height:1.5!important;margin-bottom:1.5rem}
+        /* Critical Mobile CSS Premium - Above the fold otimizado */
+        :root {
+          --primary: #9F86C0;
+          --secondary: #A8B5A5;
+          --accent: #FF4081;
+          --text: #3A3A3A;
+          --text-light: #555555;
+          --bg: #FFFFFF;
+          --border: #e2e8f0;
+          --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+          --font-base: 'Inter', 'Poppins', sans-serif;
+          --font-display: 'Poppins', 'Montserrat', sans-serif;
+          --font-size-base: 16px;
+          --line-height-base: 1.7;
+          --mobile-touch-target: 48px;
+          --mobile-border-radius: 8px;
+          --mobile-max-width: 350px;
+        }
+
+        /* Reset e Base */
+        * { box-sizing: border-box; }
+        
+        body {
+          margin: 0;
+          font-family: var(--font-base);
+          line-height: var(--line-height-base);
+          color: var(--text);
+          overflow-x: hidden;
+          font-size: var(--font-size-base);
+          text-rendering: optimizeLegibility;
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+          padding-top: 80px; /* Compensate for fixed header */
+        }
+
+        /* Critical Layout */
+        .header { 
+          position: fixed; 
+          width: 100%;
+          top: 0; 
+          left: 0;
+          z-index: 999; 
+          background: var(--bg);
+          box-shadow: var(--shadow);
+          transition: transform 0.3s ease;
+          padding: 1.2rem 0;
+        }
+
+        .header.scrolled {
+          padding: 0.8rem 0;
+          background-color: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(10px);
+        }
+
+        .container {
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 0 1rem;
+        }
+
+        .hero { 
+          min-height: calc(100vh - 80px); 
+          display: flex; 
+          align-items: center;
+          padding: 2rem 0;
+          text-align: center;
+        }
+
+        /* Touch Targets Premium */
+        .btn {
+          min-height: var(--mobile-touch-target);
+          padding: 0.75rem 1.5rem;
+          border-radius: var(--mobile-border-radius);
+          font-weight: 600;
+          transition: all 0.2s ease;
+          cursor: pointer;
+          border: none;
+          text-decoration: none;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          overflow: hidden;
+          transform: translateZ(0);
+        }
+
+        .btn-primary {
+          background: var(--primary);
+          color: white;
+        }
+
+        .btn-primary:hover {
+          background: var(--secondary);
+          transform: translateY(-1px);
+        }
+
+        /* Mobile Menu Premium */
+        .mobile-menu-toggle {
+          width: var(--mobile-touch-target);
+          height: var(--mobile-touch-target);
+          display: none;
+          align-items: center;
+          justify-content: center;
+          background: none;
+          border: none;
+          cursor: pointer;
+          z-index: 1001;
+        }
+
+        .mobile-menu-toggle span {
+          width: 24px;
+          height: 2px;
+          background: var(--text);
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          position: relative;
+        }
+
+        .mobile-menu-toggle span::before,
+        .mobile-menu-toggle span::after {
+          content: '';
+          position: absolute;
+          width: 24px;
+          height: 2px;
+          background: var(--text);
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .mobile-menu-toggle span::before { top: -8px; }
+        .mobile-menu-toggle span::after { top: 8px; }
+
+        .logo-img {
+          max-height: 50px;
+          width: auto;
+        }
+
+        /* Header text styles */
+        .header-text {
+          text-align: center;
+          flex-grow: 1;
+          padding: 0 2rem;
+        }
+
+        .doctor-name {
+          font-size: 1.2rem;
+          font-weight: 700;
+          font-family: var(--font-display);
+          color: var(--text);
+          margin-bottom: 0.2rem;
+        }
+
+        .doctor-specialty {
+          font-size: 0.9rem;
+          color: var(--text-light);
+          font-weight: 500;
+        }
+
+        /* Typography Mobile-First */
+        .headline {
+          font-size: 2rem;
+          line-height: 1.2;
+          margin-bottom: 1rem;
+          font-weight: 700;
+          font-family: var(--font-display);
+        }
+
+        .subheadline {
+          font-size: 1.125rem;
+          line-height: 1.5;
+          margin-bottom: 1.5rem;
+          opacity: 0.9;
+        }
+
+        /* Mobile Optimizations */
+        @media (max-width: 1024px) {
+          .mobile-menu-toggle { display: flex; }
+          
+          .main-nav {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 300px;
+            height: 100vh;
+            background: var(--bg);
+            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            transition: right 0.3s ease;
+            z-index: 1000;
+            overflow-y: auto;
+          }
+          
+          .main-nav.active { right: 0; }
+          
+          .main-nav ul {
+            flex-direction: column;
+            padding: 2rem 1rem;
+            margin: 0;
+          }
+          
+          .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          }
+        }
+
+        @media (max-width: 576px) {
+          body {
+            padding-top: 65px; /* Smaller header on mobile */
+          }
+          
+          .hero {
+            min-height: calc(100vh - 65px);
+          }
+          
+          .container {
+            padding: 0 1.25rem;
+          }
+          
+          .headline {
+            font-size: 1.75rem;
+            line-height: 1.15;
+            max-width: 12ch;
+            margin: 0 auto 0.75rem;
+          }
+          
+          .subheadline {
+            font-size: 1.125rem;
+            line-height: 1.5;
+          }
+          
+          .btn {
+            width: 100%;
+            max-width: 350px;
+            margin: 0.5rem auto;
+          }
+          
+          .doctor-name {
+            font-size: 1rem;
+          }
+          
+          .doctor-specialty {
+            font-size: 0.8rem;
+          }
+          
+          h1 { 
+            font-size: 1.875rem;
+            line-height: 1.2;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+          }
+          
+          h2 { 
+            font-size: 1.5rem;
+            line-height: 1.3;
+            font-weight: 600;
+          }
+          
+          h3 { 
+            font-size: 1.25rem;
+            line-height: 1.4;
+            font-weight: 600;
+          }
+          
+          p {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1.25rem;
+          }
+        }
+
+        /* Hover States para Desktop */
+        @media (hover: hover) {
+          .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+          }
         }
     </style>
     
@@ -103,8 +351,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Preload para imagens críticas -->
-    <link rel="preload" as="image" href="images/simplificadas/logo-header.webp" type="image/webp">
-    <link rel="preload" as="image" href="images/simplificadas/logo-header.webp" type="image/png">
     <link rel="preload" as="image" href="images/simplificadas/novoHero.webp" type="image/webp">
     <link rel="preload" as="image" href="images/simplificadas/novoHero.webp" type="image/png">
     
@@ -165,19 +411,13 @@
 <body>
     <header class="header">
         <div class="container">
-            <div class="logo">
-                <a href="#hero">
-                    <picture>
-                        <source srcset="images/simplificadas/logo-header.webp" type="image/webp">
-                        <img src="images/simplificadas/logo-header.webp" alt="Dr. Daniel Araújo - Nutrologia e Emagrecimento" class="logo-img">
-                    </picture>
-                </a>
+            <div class="header-text">
+                <div class="doctor-name">Dr. Daniel Araújo</div>
+                <div class="doctor-specialty">Médico Nutrólogo</div>
             </div>
             
             <!-- Mobile Menu Toggle -->
             <button class="mobile-menu-toggle" aria-label="Abrir menu">
-                <span></span>
-                <span></span>
                 <span></span>
             </button>
             
@@ -198,7 +438,7 @@
         <div class="container">
             <div class="hero-content">
                 <h2 class="headline">Tratamento Médico para Perda de Peso</h2>
-                <p class="subheadline">Para quem já tentou de tudo para emagrecer: cuidado especializado com o Dr. Daniel Araújo</p>
+                <p class="subheadline">Para quem já tentou de tudo para emagrecer!</p>
                 <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">AGENDAR CONSULTA</a>
             </div>
         </div>
@@ -207,7 +447,7 @@
     <!-- 2. Seção Problemas Externos e Internos -->
     <section class="problems" id="problemas">
         <div class="container">
-            <h2 class="section-title">Desafios Comuns na Perda de Peso que Você Enfrenta</h2>
+            <h2 class="section-title">Você tem passado por alguma dessas situações?</h2>
             
             <div class="problem-cards">
                 <div class="problem-card">
@@ -217,7 +457,7 @@
                             <img src="images/simplificadas/problema-1.webp" alt="O vestido que não serve mais" class="problem-img" loading="lazy">
                         </picture>
                     </div>
-                    <h3>Quando seu vestido favorito não fecha mais</h3>
+                    <h3>Sentir-se traída pela sua própria roupa!</h3>
                     <p>Você se prepara com carinho para uma ocasião importante e, ao vestir seu look escolhido, percebe que ele não serve. A decepção é tamanha que você pensa em desistir de ir.</p>
                 </div>
 
@@ -225,30 +465,33 @@
                     <div class="problem-image">
                         <img src="images/simplificadas/problema-2.webp" alt="O ciclo emocional sem fim" class="problem-img" loading="lazy">
                     </div>
-                    <h3>Quando as emoções comandam o prato</h3>
-                    <p>O estresse leva à alimentação emocional, gerando culpa e intensificando ainda mais o estresse — um ciclo que parece não ter fim, com a comida oscilando entre conforto e sofrimento.</p>
+                    <h3>Descontar na comida por estresse</h3>
+                    <p>O estresse empurra você à comida, e cada mordida traz culpa, só aumentando a tensão — um ciclo infinito em que o prato conforta e machuca ao mesmo tempo.</p>
                 </div>
 
                 <div class="problem-card">
                     <div class="problem-image">
                         <img src="images/simplificadas/problema-3.webp" alt="Meu corpo não responde mais como antes" class="problem-img" loading="lazy">
                     </div>
-                    <h3>"Meu corpo não responde mais como antes"</h3>
-                    <p>Anos atrás, cortar doces por duas semanas já mostrava resultados; agora, por mais que você se dedique, seu metabolismo parece não cooperar.</p>
+                    <h3>Seu metabolismo não é mais o mesmo</h3>
+                    <p>Há alguns anos, bastava duas semanas sem doces para notar diferença; hoje, mesmo com todo esforço, seu metabolismo parece travado.</p>
                 </div>
+
 
                 <div class="problem-card">
                     <div class="problem-image">
                         <img src="images/simplificadas/problema-4.webp" alt="A sabotagem não intencional" class="problem-img" loading="lazy">
                     </div>
-                    <h3>Quando o apoio atrapalha</h3>
-                    <p>Mesmo após tantas tentativas, você decide tentar de novo — e ouve ‘só um pedaço não vai fazer mal’ ou ‘você está ótima assim’, tornando sua jornada ainda mais solitária.</p>
+                    <h3>Apoio que sabota sua dieta</h3>
+                    <p>Depois de tantas tentativas, você resolve tentar de novo — mas escuta ‘come só um pedacinho’ ou ‘você já está ótima’, e sua jornada parece ainda mais solitária.</p>
                 </div>
             </div>
+
             
             <div class="empathy-message">
-                <p>“Se alguma dessas situações fez você pensar ‘é exatamente isso’, saiba que milhares de mulheres enfrentam essas mesmas lutas diariamente, muitas vezes sem o suporte que merecem.”</p>
+                <p>“Se ao ler isto você pensou ‘sou eu’, saiba que milhares de mulheres encaram os mesmos desafios todos os dias, quase sempre sem o apoio que merecem.”</p>
             </div>
+
         </div>
     </section>
 
@@ -261,47 +504,54 @@
                 <div class="attempt-item">
                     <div class="icon-wrapper">
                         <i class="fas fa-utensils"></i>
-                    </div>
+                   </div>
                     <h3>Dietas populares</h3>
-                    <p>Prometem resultados rápidos, mas não consideram sua rotina intensa — trabalho, casa e família — tornando-as impossíveis de sustentar.</p>
+                    <p>Elas prometem perder peso depressa, mas ignoram seu dia corrido — trabalho, casa e família — e viram um sacrifício impossível de manter.</p>
                 </div>
+
                 
                 <div class="attempt-item">
                     <div class="icon-wrapper">
                         <i class="fas fa-mobile-alt"></i>
                     </div>
                     <h3>Apps de contagem de calorias</h3>
-                    <p>Monitorar cada mordida exige tempo e atenção que você simplesmente não dispõe.</p>
+                    <p>Registrar cada mordida consome tempo e energia que já faltam, e o controle vira um fardo exaustivo.</p>
                 </div>
+
                 
                 <div class="attempt-item">
                     <div class="icon-wrapper">
                         <i class="fas fa-pills"></i>
-                    </div>
+                   </div>
                     <h3>Produtos de emagrecimento</h3>
-                    <p>Vendem soluções caras para emagrecimento rápido sem eficácia comprovada, mas só trazem frustração e riscos à sua saúde.</p>
+                    <p>Prometem emagrecer rápido por um alto preço, sem prova de eficácia, e acabam só em frustração e riscos à saúde.</p>
                 </div>
+
                 
                 <div class="attempt-item">
                     <div class="icon-wrapper">
                         <i class="fas fa-apple-alt"></i>
                     </div>
                     <h3>Nutricionistas convencionais</h3>
-                    <p>Profissionais que contam apenas calorias, sem compreender os gatilhos emocionais por trás da sua alimentação.</p>
+                    <p>Eles focam só nas calorias e não enxergam os gatilhos emocionais que dirigem o seu prato.</p>
                 </div>
+
                 
                 <div class="attempt-item">
                     <div class="icon-wrapper">
                         <i class="fas fa-dumbbell"></i>
                     </div>
-                    <h3>Personal trainers</h3>
-                    <p>Programas de exercício que ignoram sua agenda cheia de tarefas.</p>
+                    <h3>Treinos que atropelam sua agenda</h3>
+                    <p>Planos de exercícios pensados sem levar em conta a avalanche de tarefas do seu dia.</p>
                 </div>
+
             </div>
             
             <div class="attempts-conclusion">
-                <p class="empathy-text">…e você continuou sem um método que realmente se adaptasse ao seu dia a dia repleto de responsabilidades.</p>
-                <p class="fear-highlight">Hoje, você sabe que merece uma abordagem verdadeiramente eficiente, feita para as suas necessidades de saúde.</p>
+               <p class="empathy-text">…e você segue sem achar uma solução que se encaixe na rotina corrida e cheia de cobranças.</p>
+
+               <p class="fear-highlight">Você merece uma solução que funcione de verdade, feita para a sua saúde e rotina.</p>
+
                 <div class="cta-after-message" style="text-align: center; margin-top: 3rem;">
                     <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
                 </div>
@@ -314,7 +564,7 @@
         <div class="container">
             <div class="guide-intro">
                 <h2 class="section-title">Conheça o Médico Nutrólogo Dr. Daniel</h2>
-                <p class="guide-intro-text">Cuidado que compreende suas lutas e respeita sua realidade</p>
+                <p class="guide-intro-text">Tratamento que compreende suas lutas e respeita sua realidade</p>
             </div>
             
             <div class="guide-content">
@@ -326,7 +576,7 @@
                 <p class="credentials">Médico Nutrólogo | CRM 48645 | RQE: 44715</p>
                 <p class="education">Formado pela UFMG e especialista em Nutrologia pela Associação Brasileira de Nutrologia (ABRAN) e pela Associação Médica Brasileira (AMB)</p>
                     
-                    <p class="empathy-text">Cada trajetória de saúde é única e exige mais do que métodos genéricos. Por isso, meu foco é proporcionar um cuidado médico ajustado ao seu estilo de vida, para que você se sinta escutada e apoiada em cada etapa.</p>
+                    <p class="empathy-text">Cada trajetória de saúde é única e exige mais do que métodos genéricos. Por isso, meu foco é proporcionar um tratamento médico ajustado ao seu estilo de vida, para que você se sinta escutada e apoiada em cada etapa.</p>
                 </div>
                 
                 <div class="medical-difference">
@@ -339,7 +589,7 @@
                         <li><strong>Alternativa eficaz</strong> com resultados sustentáveis e acompanhamento médico qualificado</li>
                     </ul>
                     <div class="empathy-image">
-                        <img src="images/simplificadas/empatia-medico.webp" alt="Empatia e cuidado médico" class="empathy-img" loading="lazy">
+                        <img src="images/simplificadas/empatia-medico.webp" alt="Empatia e tratamento especializado" class="empathy-img" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -613,14 +863,6 @@
                     </ul>
                 </div>
                 
-                <div class="footer-social">
-                    <h3>Redes Sociais</h3>
-                    <div class="social-icons">
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
             </div>
             
             <div class="footer-bottom">
