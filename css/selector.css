@@ -46,6 +46,7 @@ html, body {
 }
 
 .gender-button {
+    width: 100%; /* Garante que o botão ocupe a largura do container */
     display: flex;
     align-items: center;
     justify-content: center;
