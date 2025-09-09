@@ -24,7 +24,42 @@
             });
             return false;
         }
+        
+        // Função combinada para rastrear conversões no Google Ads e Facebook
+        function rastrearConversaoWhatsApp(url) {
+            // Rastrear no Facebook Pixel
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'WhatsApp - Agendamento de Consulta',
+                    content_category: 'Consulta Médica',
+                    value: 0.00,
+                    currency: 'BRL'
+                });
+            }
+            
+            // Manter rastreamento do Google Ads
+            return gtag_report_conversion(url);
+        }
     </script>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1447623939683492');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1447623939683492&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Clínica de Nutrologia e Emagrecimento do Dr. Daniel Araújo - Tratamento médico especializado para mulheres que lutam contra o ganho de peso e a alimentação emocional">
@@ -427,7 +462,7 @@
                     <li><a href="#guia">Sobre o Dr.</a></li>
                     <li><a href="#plano">O Método</a></li>
                     <li><a href="#depoimentos">Depoimentos</a></li>
-                    <li><a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-nav">Agendar Consulta</a></li>
+                    <li><a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-nav">Agendar Consulta</a></li>
                 </ul>
             </nav>
         </div>
@@ -439,7 +474,7 @@
             <div class="hero-content">
                 <h2 class="headline">Tratamento Médico para Perda de Peso</h2>
                 <p class="subheadline">Para quem já tentou de tudo para emagrecer!</p>
-                <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">AGENDAR CONSULTA</a>
+                <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">AGENDAR CONSULTA</a>
             </div>
         </div>
     </section>
@@ -553,7 +588,7 @@
                <p class="fear-highlight">Você merece uma solução que funcione de verdade, feita para a sua saúde e rotina.</p>
 
                 <div class="cta-after-message" style="text-align: center; margin-top: 3rem;">
-                    <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
+                    <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
                 </div>
             </div>
         </div>
@@ -677,7 +712,7 @@
                 <div class="cta-options">
                     <div class="whatsapp-option">
                         <h3>Entre em contato pelo WhatsApp</h3>
-                        <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp">
+                        <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp">
                             <i class="fab fa-whatsapp"></i> 37 98406-0914
                         </a>
                     </div>
@@ -834,7 +869,7 @@
             <h2 class="cta-title">Dê o primeiro passo hoje</h2>
             <p class="cta-text" style="text-align: center !important; margin-left: auto !important; margin-right: auto !important;">Sua jornada para uma vida mais equilibrada e plena começa com uma decisão</p>
             <div class="cta-final-buttons">
-                <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp" style="padding: 1rem 1.5rem; font-size: 1rem; max-width: 250px;">
+                <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp" style="padding: 1rem 1.5rem; font-size: 1rem; max-width: 250px;">
                     <i class="fab fa-whatsapp"></i> Agendar Consulta
                 </a>
                 <p class="cta-helper-text"></p>

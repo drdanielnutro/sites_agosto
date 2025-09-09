@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste do Pixel do Facebook</title>
+    
+    <!-- Google Ads Tag -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-724909583"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-724909583');
+        
+        function gtag_report_conversion(url) {
+            var callback = function () {
+                if (typeof(url) != 'undefined') {
+                    window.location = url;
+                }
+            };
+            gtag('event', 'conversion', {
+                'send_to': 'AW-724909583/mtstCKG-1YkZEI_81NkC',
+                'event_callback': callback
+            });
+            return false;
+        }
+        
+        // Função combinada para rastrear conversões no Google Ads e Facebook
+        function rastrearConversaoWhatsApp(url) {
+            // Rastrear no Facebook Pixel
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'WhatsApp - Agendamento de Consulta',
+                    content_category: 'Consulta Médica',
+                    value: 0.00,
+                    currency: 'BRL'
+                });
+                console.log('✅ Evento Lead enviado ao Facebook Pixel');
+            } else {
+                console.log('⚠️ Facebook Pixel não carregado');
+            }
+            
+            // Manter rastreamento do Google Ads
+            console.log('✅ Conversão Google Ads rastreada');
+            return gtag_report_conversion(url);
+        }
+    </script>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1447623939683492');
+    fbq('track', 'PageView');
+    console.log('✅ Facebook Pixel inicializado - ID: 1447623939683492');
+    console.log('✅ Evento PageView enviado');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1447623939683492&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 { color: #333; }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 10px 5px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #128C7E; }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .warning { background: #fff3cd; color: #856404; }
+        .info { background: #d1ecf1; color: #0c5460; }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Teste de Implementação - Pixel do Facebook</h1>
+    
+    <div class="test-section">
+        <h2>📊 Informações do Pixel</h2>
+        <div class="status info">
+            <strong>ID do Pixel:</strong> <code>1447623939683492</code><br>
+            <strong>Eventos Configurados:</strong> PageView (automático), Lead (clique WhatsApp)
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>✅ Status da Implementação</h2>
+        <div id="pixel-status" class="status warning">
+            Verificando status do Pixel...
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2>🔘 Teste de Botões</h2>
+        <p>Clique nos botões abaixo e verifique o console do navegador (F12):</p>
+        
+        <a href="javascript:void(0)" 
+           onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" 
+           target="_blank" 
+           class="btn">
+           📱 Botão WhatsApp Teste 1
+        </a>
+        
+        <a href="javascript:void(0)" 
+           onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" 
+           target="_blank" 
+           class="btn">
+           📱 Botão WhatsApp Teste 2
+        </a>
+    </div>
+    
+    <div class="test-section">
+        <h2>📋 Instruções de Teste</h2>
+        <ol>
+            <li>Abra o console do navegador (F12 → Console)</li>
+            <li>Instale a extensão <a href="https://chrome.google.com/webstore/detail/facebook-pixel-helper/fdgfkebogiimcoedlicjlajpkdmockpc" target="_blank">Facebook Pixel Helper</a></li>
+            <li>Recarregue a página após instalar a extensão</li>
+            <li>Verifique se o ícone da extensão mostra o pixel detectado</li>
+            <li>Clique nos botões de teste e observe o console</li>
+            <li>Acesse o <a href="https://business.facebook.com/events_manager" target="_blank">Gerenciador de Eventos do Facebook</a> para ver os eventos</li>
+        </ol>
+    </div>
+    
+    <div class="test-section">
+        <h2>🔍 Verificação Automática</h2>
+        <div id="auto-check" class="status info">
+            Executando verificações...
+        </div>
+    </div>
+    
+    <script>
+        // Verificação automática após carregamento
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                const pixelStatus = document.getElementById('pixel-status');
+                const autoCheck = document.getElementById('auto-check');
+                
+                if (typeof fbq !== 'undefined') {
+                    pixelStatus.className = 'status success';
+                    pixelStatus.innerHTML = '✅ Facebook Pixel carregado com sucesso!<br>' +
+                                           'Função <code>fbq</code> disponível no escopo global.';
+                } else {
+                    pixelStatus.className = 'status warning';
+                    pixelStatus.innerHTML = '⚠️ Facebook Pixel ainda carregando ou bloqueado.<br>' +
+                                           'Verifique se não há bloqueadores de anúncios ativos.';
+                }
+                
+                // Verificar outras funções
+                let checks = [];
+                
+                if (typeof gtag !== 'undefined') {
+                    checks.push('✅ Google Tag Manager detectado');
+                }
+                
+                if (typeof gtag_report_conversion !== 'undefined') {
+                    checks.push('✅ Função gtag_report_conversion disponível');
+                }
+                
+                if (typeof rastrearConversaoWhatsApp !== 'undefined') {
+                    checks.push('✅ Função rastrearConversaoWhatsApp disponível');
+                }
+                
+                if (checks.length > 0) {
+                    autoCheck.innerHTML = '<strong>Verificações automáticas:</strong><br>' + checks.join('<br>');
+                } else {
+                    autoCheck.innerHTML = '⚠️ Nenhuma função de rastreamento detectada';
+                }
+            }, 2000); // Aguarda 2 segundos para carregar scripts
+        });
+    </script>
+</body>
+</html>

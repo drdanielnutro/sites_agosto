@@ -2,6 +2,9 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Language: 
+Only speak in brazilian portuguese PT-BR 
+
 ## Project Overview
 This repository contains multiple landing page websites for Dr. Daniel Araújo's nutrition clinic, specializing in weight loss and nutritional health. The sites are built using HTML, CSS, and JavaScript, following the StoryBrand marketing methodology with gender-specific content targeting.
 
