@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow specific directories
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap Location
+Sitemap: https://nutrologodivinopolis.com.br/sitemap.xml

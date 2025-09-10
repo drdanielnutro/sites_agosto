@@ -1,8 +1,8 @@
 RewriteEngine On
 
-# Redirecionamento forçado da raiz para /masculino/
-RewriteCond %{REQUEST_URI} ^/$
-RewriteRule ^(.*)$ https://nutrologodivinopolis.com.br/masculino/ [R=301,L]
+# Redirecionamento forçado da raiz para /masculino/ (REGRA DESATIVADA)
+# RewriteCond %{REQUEST_URI} ^/$
+# RewriteRule ^(.*)$ https://nutrologodivinopolis.com.br/masculino/ [R=301,L]
 
 # URL para a página feminina
 RewriteRule ^feminino/?$ feminino/index.html [L]

@@ -12,7 +12,7 @@
 
         gtag('config', 'AW-724909583');
     </script>
-    <!-- Event snippet for Clicou em Agendar - Masculino conversion page -->
+    <!-- Event snippet for Masculino conversion page -->
     <script>
         function gtag_report_conversion(url) {
             var callback = function () {
@@ -21,12 +21,49 @@
                 }
             };
             gtag('event', 'conversion', {
-                'send_to': 'AW-724909583/mtstCKG-1YkZEI_81NkC',
+                'send_to': 'AW-724909583/iJtnCOTph78DEI_81NkC',
                 'event_callback': callback
             });
             return false;
         }
+        
+        // Função combinada para rastrear conversões no Google Ads e Facebook
+        function rastrearConversaoWhatsApp(url) {
+            // Rastrear no Facebook Pixel - ESPECÍFICO MASCULINO
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'WhatsApp - Consulta Masculina',
+                    content_category: 'Nutrologia Masculina',
+                    value: 0.00,
+                    currency: 'BRL',
+                    content_type: 'masculino',
+                    page_location: window.location.pathname
+                });
+            }
+            
+            // Manter rastreamento do Google Ads com ID masculino
+            return gtag_report_conversion(url);
+        }
     </script>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1447623939683492');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1447623939683492&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="🏆 Tratamento médico para emagrecimento focado em homens. Vá além da balança e recupere seu vigor, energia e ânimo com um método baseado em dados.">
@@ -37,7 +74,7 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://nutrologodivinopolis.com.br/masculino">
+    <meta property="og:url" content="https://nutrologodivinopolis.com.br/masculino/">
     <meta property="og:title" content="Dr. Daniel Araújo | Emagrecimento, Vigor e Energia para Homens">
     <meta property="og:description" content="Tratamento médico para emagrecimento que vai além da balança. Recupere seu vigor e energia com um método sério e baseado em dados.">
     <meta property="og:image" content="https://nutrologodivinopolis.com.br/masculino/assets/img/m_og-image-optimized.webp">
@@ -48,13 +85,13 @@
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://nutrologodivinopolis.com.br/masculino">
+    <meta property="twitter:url" content="https://nutrologodivinopolis.com.br/masculino/">
     <meta property="twitter:title" content="Dr. Daniel Araújo | Emagrecimento, Vigor e Energia para Homens">
     <meta property="twitter:description" content="Tratamento médico para emagrecimento que vai além da balança. Recupere seu vigor e energia com um método sério e baseado em dados.">
     <meta property="twitter:image" content="https://nutrologodivinopolis.com.br/masculino/assets/img/m_og-image-optimized.webp">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://nutrologodivinopolis.com.br/masculino">
+    <link rel="canonical" href="https://nutrologodivinopolis.com.br/masculino/">
     
     <title>Dr. Daniel Araújo | Nutrologia e Saúde Masculina</title>
     
@@ -372,7 +409,7 @@
       "@type": "MedicalOrganization",
       "name": "Clínica Dr. Daniel Araújo - Emagrecimento e Vigor Masculino",
       "description": "Clínica de Nutrologia Médica e Emagrecimento Masculino para Homens que Querem Emagrecer e Recuperar Energia e Desempenho.",
-      "url": "https://nutrologodivinopolis.com.br/masculino",
+      "url": "https://nutrologodivinopolis.com.br/masculino/",
       "telephone": "+55-37-98406-0914",
       "address": {
         "@type": "PostalAddress",
@@ -436,7 +473,7 @@
                     <li><a href="#guia">O Especialista</a></li>
                     <li><a href="#plano">O Método</a></li>
                     <li><a href="#depoimentos">Casos Reais</a></li>
-                    <li><a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-nav">Agendar Consulta</a></li>
+                    <li><a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-nav">Agendar Consulta</a></li>
                 </ul>
             </nav>
         </div>
@@ -447,7 +484,7 @@
             <div class="hero-content">
                 <h2 class="headline">Tratamento Médico para Perda de Peso</h2>
                 <p class="subheadline">Para homens que querem emagrecer e recuperar o vigor!</p>
-                <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
+                <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
             </div>
         </div>
     </section>
@@ -536,7 +573,7 @@
                 <p class="empathy-text">... está cansado de não ver resultados?</p>
                 <p class="fear-highlight">O tratamento médico para perda de peso promove um progresso real, tanto na sua saúde quanto na sua vida!</p>
                 <div class="cta-after-message" style="text-align: center; margin-top: 3rem;">
-                    <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
+                    <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-hero">Agendar Consulta</a>
                 </div>
             </div>
         </div>
@@ -628,7 +665,7 @@
                 <div class="cta-options">
                     <div class="whatsapp-option">
                         <h3>A saúde não espera. Agende sua consulta.</h3>
-                        <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp">
+                        <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp">
                             <i class="fab fa-whatsapp"></i> 37 98406-0914
                         </a>
                     </div>
@@ -743,7 +780,7 @@ Com um plano médico sério e personalizado, você retoma o controle da sua saú
 Agende sua consulta agora.
 </p>
             <div class="cta-final-buttons">
-                <a href="javascript:void(0)" onclick="return gtag_report_conversion('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp-large btn-primary">
+                <a href="javascript:void(0)" onclick="return rastrearConversaoWhatsApp('https://wa.me/5537984060914')" target="_blank" class="btn btn-whatsapp-large btn-primary">
                     <i class="fab fa-whatsapp"></i> Agendar Consulta
                 </a>
                 <p class="cta-helper-text">Atendimento exclusivo e direto.</p>
